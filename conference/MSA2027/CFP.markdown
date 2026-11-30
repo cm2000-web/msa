@@ -1,11 +1,7 @@
 ---
 layout: 27conference
-title: Call for Papers (MSA 2027)
-permalink: /conference/MSA2027/CFP/
-sidebar:
-  - title: ""
-    image: conference/MSA2026/assets/logo1.jpg
-  - nav: conf_nav_27
+title: Call for Papers — MSA 2027 · Modernism, Expanded Universe
+permalink: /conference/MSA2027/CFP
 masthead: false
 footer: false
 minimal_mistakes_skin: "dark"
@@ -13,41 +9,46 @@ classes:
   - dark-theme
 ---
 
-<head>
-
-</head>
-
-<style>
-
-  
-</style>
-
-
 <body>
  
-<div class="CFP-full">
-<div class="CFP-body">
+<div class="page">
+	<nav class="spine" aria-label="Conference">
+		<div class="mark">
+		<strong class="msa-letters"><span>M</span><span>S</span><span>A</span></strong>
+		2027<br>Tallahassee
+		</div>
+		<ul>
+		<li><a href="https://www.moderniststudies.org/conference/MSA2027/seminars/">Tallahassee</a></li>
+		<li><a href="https://www.moderniststudies.org/conference/MSA2027/cfp/"  class="here">CFP</a></li>
+		<li><a href="#seminars">Seminars</a></li>
+		<li><a href="https://www.moderniststudies.org/conference/MSA2027/workshops/">Workshops</a></li>
+		<li><a href="https://www.moderniststudies.org/conference/MSA2027/travel/">Travel</a></li>
+		<li><a href="https://www.moderniststudies.org/conference/MSA2027/events/">Events</a></li>
+		<li><a href="https://www.moderniststudies.org/conference/MSA2027/registration/">Registration</a></li>
+		<li><a href="https://www.moderniststudies.org/conference/MSA2027/program/">Program</a></li>
+		</ul>
+	</nav>
 
-<!--color: 1e6cb6; box-shadow: 0 0 8px 8px white inset; -->
-
-
-<img src="/conference/MSA2027/assets/hero.jpg" style="width= 100%; height: auto;" alt="MSA 2027: Modernism, Expanded Universe. Tallahassee, Florida. Black starfield with striped geometric steps after Josef Albers.">
-
-<div style="font-size: .5rem; color: #9a968c; text-align: right;">
-	François Bucher / Josef Albers, "Despite Straight Lines"
-</div>
-
-<h1>Call for Papers</h1>
+<main>
+<header class="hero">
+	<img class="hero-poster" src="/conference/MSA2027/assets/hero.jpg" style="width= 100%; height: auto;" alt="MSA 2027: Modernism, Expanded Universe. Tallahassee, Florida. Black starfield with striped geometric steps after Josef Albers.">
+	<div style="font-size: .5rem; color: #9a968c; text-align: right;">
+		François Bucher / Josef Albers, "Despite Straight Lines"
+	</div>
+	<h1 class="page-kicker">Call for Papers</h1>
+</header>
 
 <hr class="rule" />
 
-<h2>MSA 2027: Modernism, Expanded Universe<br>
+<section class="prose" aria-labelledby="introduction">
+<h4>MSA 2027: Modernism, Expanded Universe<br>
 Florida State University, Tallahassee, Florida · December 2–5, 2027
-</h2>
+</h4>
 
 <p>After a generation of expansion, modernist studies has outgrown its canonical metropoles, its old periodization, and the line between high art and mass culture. MSA 2027 asks what that expanded universe looks like now. We invite work that pluralizes modernism, grounds it in particular texts, objects, and places, and tests it at new scales, from deep time to the single page. Meeting a century after 1927, on Apalachee homelands in Florida's Panhandle, we also welcome work on Southern, Gulf, and hemispheric modernisms, environment and extraction, and modernism's neighboring fields. Proposals on any aspect of modernism, in any medium or discipline, are welcome. </p>
+</section>
 
-<h3>Submission Guidelines</h3>
+<h2>Submission Guidelines</h2>
 
 <p>All proposals are submitted through ExOrdo at [<a href="https://msa2027.exordo.com/" target="_blank">msa2027.exordo.com</a>].</p>
 
@@ -63,7 +64,7 @@ Florida State University, Tallahassee, Florida · December 2–5, 2027
 
 <p>Each person may appear once as a seminar leader or participant and once on a panel or roundtable. Workshops and Making and Doing don't count toward these limits. All participants must be MSA members for 2027–28 and are expected to present in person.</p>
 
-<h3>Contacts</h3>
+<h2>Contacts</h2>
 <ul>
  <li>Questions about the conference: <a href="mailto:msa2027tally@gmail.com" target="_blank">msa2027tally@gmail.com</a> </li>
  <li>Questions about membership and registration: Tamlyn Avery, <a href="mailto:tamlyn.avery@adelaide.edu.au" target="_blank">tamlyn.avery@adelaide.edu.au</a> </li>
@@ -74,7 +75,7 @@ Florida State University, Tallahassee, Florida · December 2–5, 2027
 
 <h1>MSA2027 -- CFP</h1>
 <h2>Theme: Modernism, Expanded Universe<br>
-Florida State University, Tallahassee, Florida, December 2-5, 2027</h2>
+Florida State University, Tallahassee, Florida, December 2–5, 2027</h2>
 
 <p>Seminar and workshop proposals are due March 15, 2027. Panel, roundtable, individual paper, and Modernist Making and Doing proposals are due April 30, 2027.</p>
 
@@ -140,7 +141,7 @@ Florida State University, Tallahassee, Florida, December 2-5, 2027</h2>
 
 <hr>
 
-<h3>Call for Seminar Proposals</h3>
+<h2>Call for Seminar Proposals</h2>
 
 <p>Seminars are a central feature of the MSA conference. They are longer sessions of no more than 12 participants, designed to generate lively exchange and future collaborations. Each participant writes a brief position paper (5-7 pages) that is circulated to and read by all participants before the conference. Participants sign up for seminars first come, first served when they register.</p>
 
@@ -148,7 +149,7 @@ Florida State University, Tallahassee, Florida, December 2-5, 2027</h2>
 
 <p><a href="https://msa2027.exordo.com/" target="_blank">Submit seminar proposals</a> by March 15, 2027. Please provide a 300-word description of the seminar's purpose and format. Seminar leaders' bios are limited to 100 words.</p>
 
-<h3>Call for Workshop Proposals</h3>
+<h2>Call for Workshop Proposals</h2>
 
 <p>Workshops can take the form of discussions, presentations, and hands-on demonstrations. Past workshops have addressed collaboration, book making, publishing, teaching, the job market, mid-career challenges, research at liberal arts colleges, alternative and non-academic careers, and the future of the profession. Workshops are held Thursday and Sunday. Participating in a workshop does not preclude participation in other parts of the conference.</p>
 
@@ -156,7 +157,7 @@ Florida State University, Tallahassee, Florida, December 2-5, 2027</h2>
 
 <p><a href="https://msa2027.exordo.com/" target="_blank">Submit workshop proposals</a> by March 15, 2027. Please include a 300-word description of the workshop's purpose and format. Participants' bios are limited to 100 words.</p>
 
-<h3>Call for Panel Proposals</h3>
+<h2>Call for Panel Proposals</h2>
 
 <p>Panels expand research and debate on a topic and present a clear rationale for the papers' collective goal. Topics are not limited to the conference theme. Please describe what each paper contributes and how it fits into a cohesive session.</p>
 
@@ -170,7 +171,7 @@ Florida State University, Tallahassee, Florida, December 2-5, 2027</h2>
 
 <p><a href="https://msa2027.exordo.com/" target="_blank">Submit panel proposals</a> by April 30, 2027. Please include a list of participants, paper titles, and a 300-500-word session abstract. Author bios are limited to 100 words.</p>
 
-<h3>Call for Roundtable Proposals</h3>
+<h2>Call for Roundtable Proposals</h2>
 
 <p>All topics will be considered. Unlike panels, roundtables gather participants around a shared concern to generate discussion among themselves and with the audience. Presenters give short position statements (5-8 minutes) responding to questions circulated in advance, take turns responding to a moderator's prompts, or try a more experimental format. Most of the session should be discussion. The program lists participants and a session abstract, not paper titles.</p>
 
@@ -185,7 +186,7 @@ Florida State University, Tallahassee, Florida, December 2-5, 2027</h2>
 
 <p><a href="https://msa2027.exordo.com/" target="_blank">Submit roundtable proposals</a> by April 30, 2027. Please include a list of participants and a 300-500-word session abstract. Participants' bios are limited to 100 words each.</p>
 
-<h3>Call for Modernist Making and Doing Proposals</h3>
+<h2>Call for Modernist Making and Doing Proposals</h2>
 
 <p>New this year, Modernist Making and Doing invites scholarship that takes a form other than the paper. Modernism was a culture of manifestos, little magazines, hand presses, studios, workshops, and laboratories. This program asks what happens when modernist studies works the same way: by building, printing, editing, mapping, coding, performing, and filming its arguments. The format is borrowed from Science and Technology Studies, and we hope it brings STS colleagues, makers, and media practitioners into the conversation.</p>
 
@@ -201,13 +202,13 @@ Florida State University, Tallahassee, Florida, December 2-5, 2027</h2>
 
 <p><a href="https://msa2027.exordo.com/" target="_blank">Submit Making and Doing proposals</a> by April 30, 2027. Please include a 300-word description of the project and what attendees will see or do; the format and its space, power, AV, and run-time needs; up to three images or a link to the work; and bios of 100 words for each contributor. Accepted presenters confirm final technical needs by September 15, 2027 and send screening files by November 1, 2027.</p>
 
-<h3>Call for Individual Paper Proposals for MSA Panel Streams</h3>
+<h2>Call for Individual Paper Proposals for MSA Panel Streams</h2>
 
 <p>Individual paper proposals must speak directly to one of this year's streams. The program committee and the SIGs in charge of each stream will build panels and roundtables from the individual papers.</p>
 
 <p><a href="https://msa2027.exordo.com/" target="_blank">Submit individual paper proposals</a> by April 30, 2027. Please include a 300-word abstract. Author bios are limited to 100 words.</p>
 
-<h3>Convocatoria de propuestas en español / Call for Spanish-Language Proposals</h3>
+<h2>Convocatoria de propuestas en español / Call for Spanish-Language Proposals</h2>
 
 <p>New this year, and as an experiment, MSA 2027 will include a thread of sessions in Spanish. We invite panels, roundtables, and individual papers in Spanish on any aspect of modernism, and especially on Latin American, Caribbean, Iberian, Latinx, and hemispheric modernisms. Tallahassee's place in the Gulf South and the circum-Caribbean makes it a fitting home for the experiment, and we hope it will open the MSA to colleagues who work mainly in Spanish.</p>
 
@@ -221,7 +222,7 @@ Florida State University, Tallahassee, Florida, December 2-5, 2027</h2>
 
 <p><a href="https://msa2027.exordo.com/" target="_blank">Envíe sus propuestas en español</a> antes del 30 de abril de 2027.</p>
 
-<h3>Participation</h3>
+<h2>Participation</h2>
 
 <p>To involve as many people as possible, the MSA limits each person to one appearance in each category below:</p>
 
@@ -234,11 +235,11 @@ Florida State University, Tallahassee, Florida, December 2-5, 2027</h2>
 
 <p>All attendees must be MSA members with dues paid for 2027-28 (membership runs July 1 to June 30) and any past dues paid in full. See the <a href="/members/">MSA website</a> for details. Participants are expected to present in person.</p>
 
-<h3>MSA Conference Policies</h3>
+<h2>MSA Conference Policies</h2>
 
 <p>The Modernist Studies Association is an independent, member-run scholarly society. The policies below are set by the MSA and apply to all MSA 2027 conference events.</p>
 
-<h3>Conference Accessibility</h3>
+<h2>Conference Accessibility</h2>
 
 <p>The MSA is committed to ensuring that all registrants can participate in conference events. We ask all attendees to think about access and to work with the organizers to create an event that welcomes everyone.</p>
 
@@ -246,7 +247,7 @@ Florida State University, Tallahassee, Florida, December 2-5, 2027</h2>
  
 <p>The Modernist Studies Association stands in support of the rights and dignity of our transgender and gender non-binary members and all other persons associated with our organization and conference. Open inquiry, broad participation, and mutual respect are critical to the strength of our organization and the effectiveness of our academic mission. We are committed to maintaining a welcoming organization for all participants. We ask that all participants respect individuals’ preferred name and pronoun reference when introducing speakers or citing their work or ideas.</p>
 
-<h3>Contact Information</h3>
+<h2>Contact Information</h2>
 
 <p>Questions about the conference?</p>
 <ul><li>Contact: msa2027tally@gmail.com</li></ul>
@@ -255,6 +256,16 @@ Florida State University, Tallahassee, Florida, December 2-5, 2027</h2>
 <p>Questions for the Program Committee?</p>
 <ul><li>Contact Program Chair: Sarah Cornish, sarahcornish@gmail.com</li></ul>
 
+
+
+<footer class="colophon">
+  Modernist Studies Association<span class="star" aria-hidden="true"></span>
+</footer>
+    
+</main>
+
+</div>
+</body>
 
 
 <!-- Not sure what the following script is? --> 
