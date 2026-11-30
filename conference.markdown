@@ -1,7 +1,7 @@
 ---
 layout: single
 title: Conferences
-permalink: /conference/
+permalink: conference/
 sidebar:
   nav: conference_nav
 ---
