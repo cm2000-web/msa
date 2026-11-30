@@ -1,6 +1,6 @@
 ---
 layout: single
-title: 
+title: Conferences
 permalink: /conference/
 sidebar:
   nav: conference_nav
@@ -25,7 +25,7 @@ sidebar:
 <hr>
 
 <p>If you are interested in hosting an MSA conference, please contact 
-<a href="mailto:mbradshaw@luc.edu">Melissa Bradshaw</a>, President, and 
-<a href="mailto:rhigney@ccny.cuny.edu">Robert Higney</a>, Second Vice President, for details.</p>
+<a href="mailto:agolde01@nyit.edu">Amanda Golden</a>, President, and 
+<a href="mailto:rhigney@ccny.cuny.edu">Robert Higney</a>, First Vice President, for details.</p>
 <p>&nbsp;</p>
 <!-- #EndEditable -->
