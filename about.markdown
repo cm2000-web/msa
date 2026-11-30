@@ -1,6 +1,6 @@
 ---
 layout: single
-title: 
+title: About the MSA
 permalink: /about/
 sidebar:
   nav: about_nav
