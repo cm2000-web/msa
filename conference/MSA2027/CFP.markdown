@@ -1,7 +1,7 @@
 ---
 layout: 27conference
 title: Call for Papers — MSA 2027 · Modernism, Expanded Universe
-permalink: /conference/MSA2027/CFP
+permalink: /conference/MSA2027/CFP/
 masthead: false
 footer: false
 minimal_mistakes_skin: "dark"
@@ -11,7 +11,7 @@ classes:
 
 <body>
  
-<div class="page">
+<div class="page2027">
 	<nav class="spine" aria-label="Conference">
 		<div class="mark">
 		<strong class="msa-letters"><span>M</span><span>S</span><span>A</span></strong>
