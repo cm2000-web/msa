@@ -12,261 +12,275 @@ layout: default
 
 </head>
 
-  <style>
-    :root {
-      --void: #050505;
-      --ink: #f2f0ea;
-      --mute: #9a968c;
-      --rule: rgba(242, 240, 234, 0.14);
-      --red: #e31c23;
-      --blue: #1e6fd9;
-      --yellow: #f5c518;
-    }
+<style>
 
-    * { box-sizing: border-box; }
-    html, body {
-      margin: 0;
-      background: var(--void);
-      color: var(--ink);
-      font-family: "IBM Plex Sans", system-ui, sans-serif;
-      font-size: 17px;
-      line-height: 1.5;
-      font-weight: 400;
-    }
-    a { color: inherit; text-underline-offset: 0.18em; }
-    a:hover { color: #fff; }
+/* Negating Jekyll theme structural style */
 
-    body::before {
-      content: "";
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: 0;
-      background-image:
-        radial-gradient(1px 1px at 12% 18%, rgba(255,255,255,0.7) 50%, transparent 51%),
-        radial-gradient(1px 1px at 28% 62%, rgba(255,255,255,0.45) 50%, transparent 51%),
-        radial-gradient(1.5px 1.5px at 44% 8%, rgba(255,255,255,0.55) 50%, transparent 51%),
-        radial-gradient(1px 1px at 61% 41%, rgba(255,255,255,0.35) 50%, transparent 51%),
-        radial-gradient(1px 1px at 73% 78%, rgba(255,255,255,0.6) 50%, transparent 51%),
-        radial-gradient(1.5px 1.5px at 88% 22%, rgba(255,255,255,0.4) 50%, transparent 51%),
-        radial-gradient(1px 1px at 6% 88%, rgba(255,255,255,0.5) 50%, transparent 51%),
-        radial-gradient(1px 1px at 52% 91%, rgba(255,255,255,0.3) 50%, transparent 51%),
-        radial-gradient(1px 1px at 95% 55%, rgba(255,255,255,0.55) 50%, transparent 51%),
-        radial-gradient(1px 1px at 35% 35%, rgba(255,255,255,0.25) 50%, transparent 51%);
-      background-size: 100% 100%;
-      opacity: 0.85;
-    }
+#main {
+  margin: 0;
+  padding: 0;
+}
 
-    .page2027 {
-      position: relative;
-      z-index: 1;
-      display: grid;
-      grid-template-columns: 12rem minmax(0, 42rem) 1fr;
-      min-height: 100vh;
-    }
+#page-title {
+  display: none;
+}
 
-    nav.spine {
-      padding: 2.4rem 1.2rem 3rem 1.5rem;
-      position: sticky;
-      top: 0;
-      align-self: start;
-      height: 100vh;
-    }
-    nav.spine .mark {
-      font-family: "Space Grotesk", sans-serif;
-      font-weight: 600;
-      font-size: 0.72rem;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      line-height: 1.55;
-      margin-bottom: 2.2rem;
-      color: var(--mute);
-    }
-    nav.spine .mark strong {
-      display: block;
-      font-size: 1.05rem;
-      letter-spacing: 0.06em;
-      color: var(--ink);
-      font-weight: 700;
-      margin-bottom: 0.15rem;
-    }
-    nav.spine .mark .msa-letters span:nth-child(1) { color: var(--red); }
-    nav.spine .mark .msa-letters span:nth-child(2) { color: var(--blue); }
-    nav.spine .mark .msa-letters span:nth-child(3) { color: var(--yellow); }
+/* End negation CSS */
 
-    nav.spine ul { list-style: none; margin: 0; padding: 0; }
-    nav.spine li { margin: 0 0 0.5rem; }
-    nav.spine a {
-      text-decoration: none;
-      font-family: "Space Grotesk", sans-serif;
-      font-size: 0.84rem;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: var(--mute);
-    }
-    nav.spine a:hover { color: var(--ink); }
-    nav.spine a.here {
-      color: var(--ink);
-      text-decoration: underline;
-      text-underline-offset: 0.25em;
-    }
+:root {
+  --void: #050505;
+  --ink: #f2f0ea;
+  --mute: #9a968c;
+  --rule: rgba(242, 240, 234, 0.14);
+  --red: #e31c23;
+  --blue: #1e6fd9;
+  --yellow: #f5c518;
+}
 
-    main { padding: 2.8rem 2rem 5rem 2.4rem; }
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  background: var(--void);
+  color: var(--ink);
+  font-family: "IBM Plex Sans", system-ui, sans-serif;
+  font-size: 17px;
+  line-height: 1.5;
+  font-weight: 400;
+}
+a { color: inherit; text-underline-offset: 0.18em; }
+a:hover { color: #fff; }
 
-    .hero { margin-bottom: 2.2rem; }
-    .hero-poster {
-      display: block;
-      width: 100%;
-      height: auto;
-      margin: 0;
-      border: 1px solid rgba(255,255,255,0.08);
-    }
-    .hero h1.page-kicker {
-      font-family: "Space Grotesk", sans-serif;
-      font-weight: 600;
-      font-size: 0.78rem;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--mute);
-      margin: 1.15rem 0 0;
-    }
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background-image:
+    radial-gradient(1px 1px at 12% 18%, rgba(255,255,255,0.7) 50%, transparent 51%),
+    radial-gradient(1px 1px at 28% 62%, rgba(255,255,255,0.45) 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 44% 8%, rgba(255,255,255,0.55) 50%, transparent 51%),
+    radial-gradient(1px 1px at 61% 41%, rgba(255,255,255,0.35) 50%, transparent 51%),
+    radial-gradient(1px 1px at 73% 78%, rgba(255,255,255,0.6) 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 88% 22%, rgba(255,255,255,0.4) 50%, transparent 51%),
+    radial-gradient(1px 1px at 6% 88%, rgba(255,255,255,0.5) 50%, transparent 51%),
+    radial-gradient(1px 1px at 52% 91%, rgba(255,255,255,0.3) 50%, transparent 51%),
+    radial-gradient(1px 1px at 95% 55%, rgba(255,255,255,0.55) 50%, transparent 51%),
+    radial-gradient(1px 1px at 35% 35%, rgba(255,255,255,0.25) 50%, transparent 51%);
+  background-size: 100% 100%;
+  opacity: 0.85;
+}
 
-    .rule {
-      border: 0;
-      border-top: 1px solid var(--rule);
-      margin: 2.1rem 0;
-    }
+.page2027 {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 12rem minmax(0, 42rem) 1fr;
+  min-height: 100vh;
+}
 
-    h2 {
-      font-family: "Space Grotesk", sans-serif;
-      font-size: 0.78rem;
-      font-weight: 600;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--mute);
-      margin: 0 0 0.85rem;
-    }
+nav.spine {
+  padding: 2.4rem 1.2rem 3rem 1.5rem;
+  position: sticky;
+  top: 0;
+  align-self: start;
+  height: 100vh;
+}
+nav.spine .mark {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 600;
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  line-height: 1.55;
+  margin-bottom: 2.2rem;
+  color: var(--mute);
+}
+nav.spine .mark strong {
+  display: block;
+  font-size: 1.05rem;
+  letter-spacing: 0.06em;
+  color: var(--ink);
+  font-weight: 700;
+  margin-bottom: 0.15rem;
+}
+nav.spine .mark .msa-letters span:nth-child(1) { color: var(--red); }
+nav.spine .mark .msa-letters span:nth-child(2) { color: var(--blue); }
+nav.spine .mark .msa-letters span:nth-child(3) { color: var(--yellow); }
 
-    .prose p { margin: 0 0 0.9rem; max-width: 38rem; color: #e8e4dc; }
-    .prose ul {
-      margin: 0 0 1rem;
-      padding-left: 1.15rem;
-      max-width: 38rem;
-      color: #e8e4dc;
-    }
-    .prose li { margin: 0 0 0.4rem; }
+nav.spine ul { list-style: none; margin: 0; padding: 0; }
+nav.spine li { margin: 0 0 0.5rem; }
+nav.spine a {
+  text-decoration: none;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 0.84rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--mute);
+}
+nav.spine a:hover { color: var(--ink); }
+nav.spine a.here {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
 
-    .toc { margin: 0 0 1.8rem; }
-    .toc ol {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      counter-reset: sem;
-    }
-    .toc a {
-      display: grid;
-      grid-template-columns: 2.2rem 1fr;
-      text-decoration: none;
-      padding: 0.28rem 0;
-      font-size: 0.98rem;
-      color: #e8e4dc;
-      border-bottom: 1px solid transparent;
-    }
-    .toc a:hover {
-      color: #fff;
-      border-bottom-color: var(--rule);
-    }
-    .toc a::before {
-      counter-increment: sem;
-      content: counter(sem) ".";
-      color: var(--mute);
-      font-family: "Space Grotesk", sans-serif;
-      font-size: 0.85rem;
-    }
+main { padding: 2.8rem 2rem 5rem 2.4rem; }
 
-    details.seminar {
-      border-top: 1px solid var(--rule);
-      padding: 0.75rem 0 0.95rem;
-    }
-    details.seminar:last-of-type { border-bottom: 1px solid var(--rule); }
-    details.seminar summary {
-      cursor: pointer;
-      list-style: none;
-      display: grid;
-      grid-template-columns: 2.2rem 1fr auto;
-      gap: 0.25rem;
-      align-items: baseline;
-      font-size: 1.02rem;
-    }
-    details.seminar summary::-webkit-details-marker { display: none; }
-    details.seminar summary .n {
-      color: var(--mute);
-      font-family: "Space Grotesk", sans-serif;
-      font-size: 0.85rem;
-    }
-    details.seminar summary .hint {
-      font-size: 0.72rem;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--mute);
-      font-family: "Space Grotesk", sans-serif;
-    }
-    details.seminar[open] summary .hint { color: var(--yellow); }
-    details.seminar .body {
-      padding: 0.75rem 0 0.15rem 2.2rem;
-      max-width: 36rem;
-      font-size: 0.95rem;
-      line-height: 1.48;
-      color: #cfcbc2;
-    }
-    details.seminar .leaders {
-      font-style: italic;
-      color: var(--mute);
-      margin: 0 0 0.65rem;
-    }
-    details.seminar .body p { margin: 0 0 0.7rem; }
-    details.seminar .src {
-      font-size: 0.82rem;
-      color: var(--mute);
-    }
-    details.seminar .src a { color: var(--blue); text-decoration: none; }
-    details.seminar .src a:hover { text-decoration: underline; color: #5b9ef0; }
+.hero { margin-bottom: 2.2rem; }
+.hero-poster {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+.hero h1.page-kicker {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 600;
+  font-size: 0.78rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--mute);
+  margin: 1.15rem 0 0;
+}
 
-    footer.colophon {
-      margin-top: 3rem;
-      font-family: "Space Grotesk", sans-serif;
-      font-size: 0.78rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--mute);
-    }
-    footer.colophon .star {
-      display: inline-block;
-      width: 0.45em;
-      height: 0.45em;
-      margin-left: 0.35em;
-      background: var(--yellow);
-      clip-path: polygon(50% 0%, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0% 50%, 38% 38%);
-      vertical-align: 0.05em;
-    }
+.rule {
+  border: 0;
+  border-top: 1px solid var(--rule);
+  margin: 2.1rem 0;
+}
 
-    @media (max-width: 900px) {
-      .page2027 { display: block; }
-      nav.spine {
-        position: relative;
-        height: auto;
-        padding: 1.2rem 1.3rem 0.6rem;
-        border-bottom: 1px solid var(--rule);
-      }
-      nav.spine ul {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 0.2rem 1.1rem;
-      }
-      main { padding: 1.8rem 1.3rem 3.5rem; }
-      html, body { font-size: 16px; }
-    }
-  </style>
+h2 {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--mute);
+  margin: 0 0 0.85rem;
+}
+
+.prose p { margin: 0 0 0.9rem; max-width: 38rem; color: #e8e4dc; }
+.prose ul {
+  margin: 0 0 1rem;
+  padding-left: 1.15rem;
+  max-width: 38rem;
+  color: #e8e4dc;
+}
+.prose li { margin: 0 0 0.4rem; }
+
+.toc { margin: 0 0 1.8rem; }
+.toc ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  counter-reset: sem;
+}
+.toc a {
+  display: grid;
+  grid-template-columns: 2.2rem 1fr;
+  text-decoration: none;
+  padding: 0.28rem 0;
+  font-size: 0.98rem;
+  color: #e8e4dc;
+  border-bottom: 1px solid transparent;
+}
+.toc a:hover {
+  color: #fff;
+  border-bottom-color: var(--rule);
+}
+.toc a::before {
+  counter-increment: sem;
+  content: counter(sem) ".";
+  color: var(--mute);
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 0.85rem;
+}
+
+details.seminar {
+  border-top: 1px solid var(--rule);
+  padding: 0.75rem 0 0.95rem;
+}
+details.seminar:last-of-type { border-bottom: 1px solid var(--rule); }
+details.seminar summary {
+  cursor: pointer;
+  list-style: none;
+  display: grid;
+  grid-template-columns: 2.2rem 1fr auto;
+  gap: 0.25rem;
+  align-items: baseline;
+  font-size: 1.02rem;
+}
+details.seminar summary::-webkit-details-marker { display: none; }
+details.seminar summary .n {
+  color: var(--mute);
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 0.85rem;
+}
+details.seminar summary .hint {
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--mute);
+  font-family: "Space Grotesk", sans-serif;
+}
+details.seminar[open] summary .hint { color: var(--yellow); }
+details.seminar .body {
+  padding: 0.75rem 0 0.15rem 2.2rem;
+  max-width: 36rem;
+  font-size: 0.95rem;
+  line-height: 1.48;
+  color: #cfcbc2;
+}
+details.seminar .leaders {
+  font-style: italic;
+  color: var(--mute);
+  margin: 0 0 0.65rem;
+}
+details.seminar .body p { margin: 0 0 0.7rem; }
+details.seminar .src {
+  font-size: 0.82rem;
+  color: var(--mute);
+}
+details.seminar .src a { color: var(--blue); text-decoration: none; }
+details.seminar .src a:hover { text-decoration: underline; color: #5b9ef0; }
+
+footer.colophon {
+  margin-top: 3rem;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--mute);
+}
+footer.colophon .star {
+  display: inline-block;
+  width: 0.45em;
+  height: 0.45em;
+  margin-left: 0.35em;
+  background: var(--yellow);
+  clip-path: polygon(50% 0%, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0% 50%, 38% 38%);
+  vertical-align: 0.05em;
+}
+
+@media (max-width: 900px) {
+  .page2027 { display: block; }
+  nav.spine {
+    position: relative;
+    height: auto;
+    padding: 1.2rem 1.3rem 0.6rem;
+    border-bottom: 1px solid var(--rule);
+  }
+  nav.spine ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.2rem 1.1rem;
+  }
+  main { padding: 1.8rem 1.3rem 3.5rem; }
+  html, body { font-size: 16px; }
+}
+</style>
 
 {% if page.header.overlay_color or page.header.overlay_image or page.header.image %}
   {% include page__hero.html %}
@@ -284,7 +298,7 @@ layout: default
   {% endunless %}
 {% endif %}
 
-<div id="main" role="main">
+<!-- <div id="main" role="main"> -->
 
 <div class="sticky-nav-bar" style="font-family: "Space Grotesk", sans-serif; color: #9a968c; font-size: 1em; font-optical-sizing: auto;	font-weight: 600; font-style: normal;"> 
   {% include sidebar.html %}
@@ -347,4 +361,5 @@ layout: default
   {% elsif page.id and page.related %}
     {% include page__related.html posts=site.posts %}
   {% endif %}
-</div>
+
+<!-- </div> -->
