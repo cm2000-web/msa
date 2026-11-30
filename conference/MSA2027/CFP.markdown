@@ -2,13 +2,16 @@
 layout: 27conference
 title: Call for Papers (MSA 2027)
 permalink: /conference/MSA2027/CFP/
+sidebar:
+  - title: ""
+    image: conference/MSA2026/assets/logo1.jpg
+  - nav: conf_nav_27
 masthead: false
 footer: false
 minimal_mistakes_skin: "dark"
 classes:
   - dark-theme
 ---
-
 
 <head>
 
