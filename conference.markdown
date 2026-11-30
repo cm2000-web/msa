@@ -1,10 +1,18 @@
 ---
 layout: single
 title: Conferences
-permalink: conference/
+permalink: /conference/
 sidebar:
   nav: conference_nav
 ---
+
+<style>
+
+#page-title {
+	display: none;
+}
+
+</style>
  
 <div id="main-banner"> 
 	<div class="page__hero--overlay"
