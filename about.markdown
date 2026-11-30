@@ -12,6 +12,10 @@ sidebar:
   display: none;
 }
 
+h1#page-title-hero {
+  margin-bottom: 0;
+}
+
 </style>
  
 <div id="main-banner"> 
