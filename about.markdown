@@ -1,7 +1,7 @@
 ---
 layout: single
 title: About the MSA
-permalink: about/
+permalink: /about/
 sidebar:
   nav: about_nav
 ---
