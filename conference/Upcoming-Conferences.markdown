@@ -14,7 +14,7 @@ sidebar:
 
 
 <p></p>
-<img src="/assets/postcard_tallahassee.png"	style="margin:1em" alt="" width="600" align="left" />
+<img src="/MSA2027/assets/hero.jpg"	style="margin:1em" alt="" width="100%" align="left" />
 <p></p> 
 
 <br />
@@ -51,8 +51,8 @@ We are excited to announce that Loughborough University will host the 2026 MSA C
 				
 <hr>
 
-<p>If you are interested in hosting an MSA conference, please contact <a
-	href="mailto:mbradshaw@luc.edu">Melissa Bradshaw</a>,
-President, and <a href="mailto:rhigney@ccny.cuny.edu">Rob Higney</a>, Second Vice President, for details.</p>
+<p>If you are interested in hosting an MSA conference, please contact 
+<a href="mailto:agolde01@nyit.edu">Amanda Golden</a>, President, and 
+<a href="mailto:rhigney@ccny.cuny.edu">Robert Higney</a>, First Vice President, for details.</p>
 <p>&nbsp;</p>
 <!-- #EndEditable -->

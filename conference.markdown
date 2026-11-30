@@ -9,7 +9,11 @@ sidebar:
 <style>
 
 #page-title {
-	display: none;
+  display: none;
+}
+
+h1#page-title-hero {
+  margin-bottom: 0;
 }
 
 </style>
