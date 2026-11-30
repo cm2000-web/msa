@@ -28,13 +28,15 @@ classes:
 <!--color: 1e6cb6; box-shadow: 0 0 8px 8px white inset; -->
 
 
-<img src="/conference/MSA2027/assets/hero.jpg" style="width= 100%; height: auto; box-shadow: 0 0 16px 16px #050505 inset;">
+<img src="/conference/MSA2027/assets/hero.jpg" style="width= 100%; height: auto;" alt="MSA 2027: Modernism, Expanded Universe. Tallahassee, Florida. Black starfield with striped geometric steps after Josef Albers.">
 
 <div style="font-size: .5rem; color: #9a968c; text-align: right;">
 	François Bucher / Josef Albers, "Despite Straight Lines"
 </div>
 
 <h1>Call for Papers</h1>
+
+<hr class="rule" />
 
 <h2>MSA 2027: Modernism, Expanded Universe<br>
 Florida State University, Tallahassee, Florida · December 2–5, 2027
@@ -81,7 +83,7 @@ Florida State University, Tallahassee, Florida, December 2-5, 2027</h2>
 
 <p>We meet in Tallahassee, on Apalachee homelands along the I-10 corridor, a century after 1927, a year that was either modernism's annus mirabilis or its annus horribilis. Florida has long been modernity's margin and testing ground, and the Panhandle, a biodiversity hotspot, has avant-garde tendencies of its own. We welcome proposals on any aspect of modernism, in any medium or discipline, from colleagues who would not call themselves modernists as well as those who would, and in our new Making and Doing formats.</p>
 
-<p align="center">***</p>
+<p align="center">* * *</p>
 
 <p>Modernist studies has long told its story through an annus mirabilis: 1922, the year of <em>Ulysses</em> and <em>The Waste Land</em>. MSA 2027 falls on the centenary of a year that fits that story less neatly. 1927 brought <em>To the Lighthouse</em>, <em>Le Temps retrouvé</em>, <em>Steppenwolf</em>, <em>Being and Time</em>, <em>Metropolis</em>, <em>The Jazz Singer</em>, and Laura Riding and Robert Graves's <em>A Survey of Modernist Poetry</em>, which helped give the movement its name. It was also the year Sacco and Vanzetti were executed, the year the Great Mississippi Flood displaced hundreds of thousands across the lower Mississippi valley, and the year Zora Neale Hurston went south to collect folklore in Florida. Was 1927 an annus mirabilis or an annus horribilis, and for whom? We welcome proposals that test the miracle-year model itself: what a single year can hold, and whose modernisms it leaves out.</p>
 
