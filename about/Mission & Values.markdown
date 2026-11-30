@@ -32,19 +32,15 @@ sidebar:
   
 </style>
 
-<h3>Mission</h3>
+<h2>Mission</h2>
 
 <p>The Modernist Studies Association is devoted to the study of the arts in their social, political, cultural, and intellectual contexts from the later nineteenth through the mid-twentieth century. The organization aims to develop an international and interdisciplinary forum to promote exchange among scholars in this vital and rapidly changing field.</p>
 
-<hr>
-
-<h3>Values</h3>
+<h2>Values</h2>
 
 <p>The MSA supports the professional development of its members and the ongoing work of the field through free inquiry, critical examination, the sharing of multiple and varied scholarly perspectives, and a commitment to access, inclusion, diversity, and equity. The MSA values collaboration, cross-disciplinary connection, and openness, and it aspires to create spaces hospitable to the diverse intellectual and professional interests of its members. As a future-facing organization, we are committed to interrogating and dismantling the ways in which social, political, and historic inequalities—colonialism, segregation, fascism, homophobia, etc.—continue to shape our field. The MSA is dedicated to making modernist studies more welcoming and fostering belonging for all scholars and students of modernity. </p>
 
-<hr>
-
-<h3>Code of Conduct</h3>
+<h2>Code of Conduct</h2>
 
 <p>This Code of Conduct applies to all forms of participation in the MSA community, including, but not limited to:</p>
 <ul>
@@ -65,10 +61,8 @@ sidebar:
 	<li>fail to disclose conflicts of interest (personal, professional, and commercial) as they relate to MSA programs and competitions.</li>
 	<li>practice deceit or fraud on the academic community or the public, including plagiarizing the work of others in written or spoken discourse.</li>
 </ul>
-
-<hr>
 		
-<h3>Reporting Conduct Violations</h3>
+<h2>Reporting Conduct Violations</h2>
 
 <p>Below you will find the process for reporting infractions of the MSA code of conduct. The MSA takes reports of this nature seriously, and has updated its Code of Conduct to reflect a robust response mechanism, especially with regard to reports of bias or harassment. As this is a living document, the MSA Board strives to be responsive to our members; the Code and reporting processes are subject to revision with Board approval and with input from our members.</p>
 
@@ -85,8 +79,6 @@ sidebar:
 		</ol>
 	</div>
 </details>
-
-<hr>
 
 <details closed>
 <summary class="accordion-one">OPTION 2: Formal Complaint</summary>	
@@ -118,8 +110,6 @@ sidebar:
 		</ol>
 	</div>
 </details>
-
-<hr>
 
 <details closed>
 <summary class="accordion-one">Sanctions</summary>	
@@ -167,8 +157,6 @@ sidebar:
 	</div>
 </details>	
 
-<hr> 
-
 <details closed>
 <summary class="accordion-one">On-Site Complaints at the Annual Conference</summary>	
 	<div class="description">		
@@ -180,8 +168,6 @@ sidebar:
 
 	</div>
 </details>
-
-<hr>
 
 <p><i>The MSA Code of Conduct was drafted by the Code of Conduct Subcommittee 2/2/21 and approved by the Executive Committee in 2/21; it was reviewed and revised 2/18/21 and 1/11/24. It is lightly adapted from the Code of Conduct prepared by the Council of Editors of Learned Journals with grateful acknowledgment. The section on reporting violations was drafted by the Code of Conduct Subcommittee 5/20/24 and approved by the Executive Committee 5/30/24. </i></p>
 
