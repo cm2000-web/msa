@@ -8,8 +8,8 @@ minimal_mistakes_skin: "dark"
 classes:
   - dark-theme
 custom_head: |
-  <meta http-equiv="refresh" content="0; url=/cfp/">
-  <link rel="canonical" href="/cfp/" />
+  <meta http-equiv="refresh" content="0; url=/conference/MSA2027/CFP/">
+  <link rel="canonical" href="/conference/MSA2027/CFP/" />
 
 ---
 
