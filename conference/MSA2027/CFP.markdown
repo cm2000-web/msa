@@ -72,8 +72,10 @@ Florida State University, Tallahassee, Florida · December 2–5, 2027</h2>
 
 <p><em>The full call for papers follows.</em></p>
 
-<div class="hero"><h1 class="page-kicker">MSA2027 -- CFP</h1></div>
-<h2>Theme: Modernism, Expanded Universe<br>
+<p>&nbsp;</p>
+
+<h2>MSA2027 -- CFP<br>
+Theme: Modernism, Expanded Universe<br>
 Florida State University, Tallahassee, Florida, December 2–5, 2027</h2>
 
 <p>Seminar and workshop proposals are due March 15, 2027. Panel, roundtable, individual paper, and Modernist Making and Doing proposals are due April 30, 2027.</p>
