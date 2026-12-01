@@ -68,6 +68,7 @@ html, body {
 }
 a { color: inherit; text-underline-offset: 0.18em; }
 a:hover { color: #fff; }
+a:visited { color: inherit; }
 
 body::before {
   content: "";
@@ -189,7 +190,8 @@ h2 {
 }
 
 .prose p::selection {
-  background-color: var(--rule);
+  color: var(--void);
+  background-color: var(--body);
 }
 
 .prose ul {

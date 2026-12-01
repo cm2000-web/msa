@@ -72,7 +72,7 @@ Florida State University, Tallahassee, Florida · December 2–5, 2027</h2>
 
 <p><em>The full call for papers follows.</em></p>
 
-<p>&nbsp;</p>
+<br><br>
 
 <h2>MSA2027 -- CFP<br>
 Theme: Modernism, Expanded Universe<br>
@@ -140,7 +140,9 @@ Florida State University, Tallahassee, Florida, December 2–5, 2027</h2>
 
 <p><strong>Modernist Making and Doing</strong>, new this year, is for scholarship that enacts its argument rather than only describing it. Modernism was a culture of hand presses, little magazines, studios, and manifestos, and these sessions invite modernist studies to work the same way: by printing, building, mapping, coding, performing, or filming. Proposals may take the form of exhibits, screenings, or hands-on sessions. The format is adapted from the Society for Social Studies of Science (4S).</p>
 
-<hr>
+<br>
+<hr class="rule">
+<br>
 
 <h2>Call for Seminar Proposals</h2>
 
@@ -251,11 +253,11 @@ Florida State University, Tallahassee, Florida, December 2–5, 2027</h2>
 <h2>Contact Information</h2>
 
 <p>Questions about the conference?</p>
-<ul><li>Contact: msa2027tally@gmail.com</li></ul>
+<ul><li>Contact: <a href="mailto:msa2027tally@gmail.com">msa2027tally@gmail.com</a></li></ul>
 <p>Questions about membership and registration?</p>
-<ul><li>Contact: Tamlyn Avery, tamlyn.avery@adelaide.edu.au</li></ul>
+<ul><li>Contact: Tamlyn Avery, <a href="mailto:tamlyn.avery@adelaide.edu.au">tamlyn.avery@adelaide.edu.au</a></li></ul>
 <p>Questions for the Program Committee?</p>
-<ul><li>Contact Program Chair: Sarah Cornish, sarahcornish@gmail.com</li></ul>
+<ul><li>Contact Program Chair: Sarah Cornish, <a href="mailto:sarahcornish@gmail.com">sarahcornish@gmail.com</a></li></ul>
 
 
 
