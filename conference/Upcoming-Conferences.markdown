@@ -22,7 +22,7 @@ sidebar:
 
 <p>We are excited to announce that MSA 2027: Modernism, Expanded Universe will be held at Florida State University, Tallahassee, Florida, December 2–5, 2027.</p>
 
-<ul><li><a href="conference/MSA2027/CFP/">Read the CFP</a></li></ul>
+<ul><li><a href="/conference/MSA2027/CFP/">Read the CFP</a></li></ul>
 
 
 <!--
