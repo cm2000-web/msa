@@ -1,16 +1,28 @@
 ---
 layout: single
-title:
+title: Modernism/modernity
 permalink: /journal/
 sidebar:
   nav: journal_nav
 ---
+
+<style>
+
+#page-title {
+  display: none;
+}
+
+h1#page-title-hero {
+  margin-bottom: 0;
+}
+
+</style>
  
 <div id="main-banner">
 	<div class="page__hero--overlay"
   style="background-color: #000; background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(/assets/mod-mod.jpg);">
     <div class="wrapper">
-	  <h1 id="page-title" class="page__title" itemprop="headline">       
+	  <h1 id="page-title-hero" class="page__title" itemprop="headline">       
           <i>Modernism/modernity</i>   
       </h1> 
     </div>
@@ -28,7 +40,8 @@ sidebar:
 <h1><i>Modernism/modernity</i>:</h1> 
 -->
 
-  			<!-- #BeginEditable "content" -->
+<!-- #BeginEditable "content" -->
+
 <ul>
 	<li>
 	<a href="https://www.press.jhu.edu/journals/modernismmodernity">Learn about the journal and instructions to submit</a>
@@ -64,5 +77,5 @@ sidebar:
 ">modernism.modernityreviews@gmail.com</a>.</p>
 
 For all other correspondence contact <a href="mailto:modernism.modernity@gmail.com">modernism.modernity@gmail.com</a>.
-       
+
 <!-- #EndEditable -->		
