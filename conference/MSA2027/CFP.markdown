@@ -41,9 +41,8 @@ classes:
 <hr class="rule" />
 
 <section class="prose" aria-labelledby="introduction">
-<h4>MSA 2027: Modernism, Expanded Universe<br>
-Florida State University, Tallahassee, Florida · December 2–5, 2027
-</h4>
+<h2 id="introduction">MSA 2027: Modernism, Expanded Universe<br>
+Florida State University, Tallahassee, Florida · December 2–5, 2027</h2>
 
 <p>After a generation of expansion, modernist studies has outgrown its canonical metropoles, its old periodization, and the line between high art and mass culture. MSA 2027 asks what that expanded universe looks like now. We invite work that pluralizes modernism, grounds it in particular texts, objects, and places, and tests it at new scales, from deep time to the single page. Meeting a century after 1927, on Apalachee homelands in Florida's Panhandle, we also welcome work on Southern, Gulf, and hemispheric modernisms, environment and extraction, and modernism's neighboring fields. Proposals on any aspect of modernism, in any medium or discipline, are welcome. </p>
 </section>
@@ -71,9 +70,9 @@ Florida State University, Tallahassee, Florida · December 2–5, 2027
  <li>Questions for the Program Committee: Program Chair Sarah Cornish, <a href="mailto:sarahcornish@gmail.com" target="_blank">sarahcornish@gmail.com</a> </li>
 </ul>
 
-<em>The full call for papers follows.</em>
+<p><em>The full call for papers follows.</em></p>
 
-<h1>MSA2027 -- CFP</h1>
+<h1 class="page-kicker">MSA2027 -- CFP</h1>
 <h2>Theme: Modernism, Expanded Universe<br>
 Florida State University, Tallahassee, Florida, December 2–5, 2027</h2>
 
