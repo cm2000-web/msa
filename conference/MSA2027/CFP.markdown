@@ -72,7 +72,7 @@ Florida State University, Tallahassee, Florida · December 2–5, 2027</h2>
 
 <p><em>The full call for papers follows.</em></p>
 
-<h1 class="page-kicker">MSA2027 -- CFP</h1>
+<div class="hero"><h1 class="page-kicker">MSA2027 -- CFP</h1></div>
 <h2>Theme: Modernism, Expanded Universe<br>
 Florida State University, Tallahassee, Florida, December 2–5, 2027</h2>
 
