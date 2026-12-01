@@ -268,7 +268,7 @@ Florida State University, Tallahassee, Florida, December 2–5, 2027</h2>
 </body>
 
 
-<!-- Not sure what the following script is? --> 
+<!-- Not sure what the following script is? 
 
 <script>
 
@@ -294,3 +294,5 @@ function createStars() {
 createStars();
 
 </script>
+
+-->
