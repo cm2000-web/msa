@@ -20,11 +20,9 @@ sidebar:
 
 <img class="hero-poster" src="/conference/MSA2027/assets/hero.jpg" style="width= 100%; height: auto;" alt="MSA 2027: Modernism, Expanded Universe. Tallahassee, Florida. Black starfield with striped geometric steps after Josef Albers.">
 
-<br />
+<p>We are excited to announce that MSA 2027: Modernism, Expanded Universe will be held at Florida State University, Tallahassee, Florida, December 2–5, 2027.</p>
 
-We are excited to announce that MSA 2027: Modernism, Expanded Universe will be held at Florida State University, Tallahassee, Florida, December 2–5, 2027.</p>
-
-<p><a href="conference/MSA2027/CFP/">Read the CFP here</a>.</p>
+<ul><li><a href="conference/MSA2027/CFP/">Read the CFP</a></li></ul>
 
 
 <!--
