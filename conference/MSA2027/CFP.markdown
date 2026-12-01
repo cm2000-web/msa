@@ -18,14 +18,14 @@ classes:
 		2027<br>Tallahassee
 		</div>
 		<ul>
-		<li><a href="https://www.moderniststudies.org/conference/MSA2027/seminars/">Tallahassee</a></li>
+		<!--<li><a href="https://www.moderniststudies.org/conference/MSA2027/seminars/">Tallahassee</a></li>-->
 		<li><a href="https://www.moderniststudies.org/conference/MSA2027/cfp/"  class="here">CFP</a></li>
-		<li><a href="#seminars">Seminars</a></li>
-		<li><a href="https://www.moderniststudies.org/conference/MSA2027/workshops/">Workshops</a></li>
-		<li><a href="https://www.moderniststudies.org/conference/MSA2027/travel/">Travel</a></li>
-		<li><a href="https://www.moderniststudies.org/conference/MSA2027/events/">Events</a></li>
-		<li><a href="https://www.moderniststudies.org/conference/MSA2027/registration/">Registration</a></li>
-		<li><a href="https://www.moderniststudies.org/conference/MSA2027/program/">Program</a></li>
+		<!--<li><a href="#seminars">Seminars</a></li>
+		<!--<li><a href="https://www.moderniststudies.org/conference/MSA2027/workshops/">Workshops</a></li>
+		<!--<li><a href="https://www.moderniststudies.org/conference/MSA2027/travel/">Travel</a></li>
+		<!--<li><a href="https://www.moderniststudies.org/conference/MSA2027/events/">Events</a></li>
+		<!--<li><a href="https://www.moderniststudies.org/conference/MSA2027/registration/">Registration</a></li>
+		<!--<li><a href="https://www.moderniststudies.org/conference/MSA2027/program/">Program</a></li>-->
 		</ul>
 	</nav>
 
@@ -148,9 +148,9 @@ Florida State University, Tallahassee, Florida, December 2–5, 2027</h2>
 
 </section>
 
-<br>
+
 <hr class="rule">
-<br>
+
 
 <section class="prose" aria-labelledby="seminar-proposals">
 <h2 id="seminar-proposals">Call for Seminar Proposals</h2>
