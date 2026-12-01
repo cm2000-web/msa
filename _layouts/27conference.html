@@ -178,10 +178,23 @@ h2 {
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--ink);
-  margin: 1rem 0 0.85rem;
+  margin: 0 0 0.85rem;
 }
 
-.prose p { margin: 0 0 0.9rem; max-width: 38rem; color: #e8e4dc; }
+.prose {
+  margin-bottom: 0.9rem;
+}
+
+.prose p { 
+  margin: 0 0 0.9rem; 
+  max-width: 38rem; 
+  color: #e8e4dc; 
+}
+
+.prose p::selection {
+  background-color: var(--rule);
+}
+
 .prose ul {
   margin: 0 0 1rem;
   padding-left: 1.15rem;
