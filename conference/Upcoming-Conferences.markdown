@@ -8,32 +8,36 @@ sidebar:
 
 <!-- #BeginEditable "content" -->
 
+<style>
+.hero-poster {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+</style>
 
-
-<hr> 
-
-
-<p></p>
-<img src="/MSA2027/assets/hero.jpg"	style="margin:1em" alt="" width="100%" align="left" />
-<p></p> 
+<img class="hero-poster" src="/conference/MSA2027/assets/hero.jpg" style="width= 100%; height: auto;" alt="MSA 2027: Modernism, Expanded Universe. Tallahassee, Florida. Black starfield with striped geometric steps after Josef Albers.">
 
 <br />
 
-We are excited to announce that Florida State University will host the 2027 MSA Conference. More coming soon! 
+We are excited to announce that MSA 2027: Modernism, Expanded Universe will be held at Florida State University, Tallahassee, Florida, December 2–5, 2027.</p>
 
-<hr> 
+<p><a href="conference/MSA2027/CFP/">Read the CFP here</a>.</p>
+
 
 <!--
 
 <hr> 
 
 <div class="page__hero--overlay"
-  style="background-color: #000; color: 1e6cb6; background-image: url(/assets/empress.jpg);">
-	<div class="wrapper">
-	  <h1 id="page-title" class="page__title" itemprop="headline" style="text-shadow: 4px 4px 4px black;">       
-		  <a href="/conference/MSA2026/registration/">Register for<br>MSA'26: Weird</a>      
-	  </h1> 
-	</div>
+style="background-color: #000; color: 1e6cb6; background-image: url(/assets/empress.jpg);">
+<div class="wrapper">
+  <h1 id="page-title" class="page__title" itemprop="headline" style="text-shadow: 4px 4px 4px black;">       
+	  <a href="/conference/MSA2026/registration/">Register for<br>MSA'26: Weird</a>      
+  </h1> 
+</div>
 </div>
 
 We are excited to announce that Loughborough University will host the 2026 MSA Conference, to be held in July. We look forward to collaborating with the <a href="https://bams.ac.uk/">British Association for Modernist Studies</a> on the event. 
@@ -48,7 +52,7 @@ We are excited to announce that Loughborough University will host the 2026 MSA C
 >October 9-12, Boston</a>
 </strong></p>
 -->
-				
+
 <hr>
 
 <p>If you are interested in hosting an MSA conference, please contact 
