@@ -32,7 +32,7 @@ footer: false
 	François Bucher / Josef Albers, "Despite Straight Lines"
 </div>
 
-<p></p>
+<!--
 
 <h1>
 SEMINARS
@@ -567,4 +567,4 @@ The seminar invites papers that examine how modernism engages with the Byzantine
 		</div>
 </details></li>	 
 
-</ol>
+</ol> -->

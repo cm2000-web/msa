@@ -21,13 +21,7 @@ footer: false
 
 
 <body>
- 
-<div class="CFP-full">
-<div class="CFP-body">
-
-<!--color: 1e6cb6; box-shadow: 0 0 8px 8px white inset; -->
-
-
+<!-- 
 
 <img src="/conference/MSA2027/assets/hero.jpg" style="width= 100%; height: auto; box-shadow: 0 0 16px 16px #050505 inset;">
 
@@ -56,7 +50,7 @@ PROGRAM
 
 
 For late adjustments to the conference programs, <a href="https://docs.google.com/document/d/1xUL8h9xp-mWJFtXBmTv_tKvb6_U8tH6ZroWiReLmB60/edit?usp=sharing">please see our addendum</a>.
- 
+--> 
 <!--
 <h2>Sharing Accessible Presentation Materials</h2>
 
