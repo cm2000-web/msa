@@ -19,7 +19,7 @@ classes:
 		</div>
 		<ul>
 		<!--<li><a href="https://www.moderniststudies.org/conference/MSA2027/seminars/">Tallahassee</a></li>-->
-		<li><a href="https://www.moderniststudies.org/conference/MSA2027/cfp/"  class="here">CFP</a></li>
+		<li><a href="https://www.moderniststudies.org/conference/MSA2027/CFP/"  class="here">CFP</a></li>
 		<!--<li><a href="#seminars">Seminars</a></li>
 		<!--<li><a href="https://www.moderniststudies.org/conference/MSA2027/workshops/">Workshops</a></li>
 		<!--<li><a href="https://www.moderniststudies.org/conference/MSA2027/travel/">Travel</a></li>
