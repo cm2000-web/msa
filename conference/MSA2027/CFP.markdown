@@ -50,7 +50,7 @@ Florida State University, Tallahassee, Florida · December 2–5, 2027</h2>
 <section class="prose" aria-labelledby="submission">
 <h2 id="submission">Submission Guidelines</h2>
 
-<p>All proposals are submitted through ExOrdo at [<a href="https://msa2027.exordo.com/" target="_blank">msa2027.exordo.com</a>].</p>
+<p>All proposals will be submitted through ExOrdo. (Proposal submission portal coming soon.)</p>
 
 <ul>
  <li><strong>Seminars</strong> (due March 15, 2027): 300-word description; leader bios of 100 words.</li>
@@ -132,7 +132,7 @@ Florida State University, Tallahassee, Florida, December 2–5, 2027</h2>
 
 <p>The conference is open to anyone, in any discipline, working on modernism.</p>
 
-<p>The conference organizers for MSA Tallahassee 2027 invite proposals for the session types below. All proposals are submitted through ExOrdo at [<a href="https://msa2027.exordo.com/" target="_blank">msa2027.exordo.com</a>].</p>
+<p>The conference organizers for MSA Tallahassee 2027 invite proposals for the session types below. (Proposal submission portal coming soon.)</p>
 
 <ul>
  <li><strong><u>Seminars (due March 15, 2027)</u></strong>: 300-word description; leader bios of 100 words.</li>
@@ -159,7 +159,7 @@ Florida State University, Tallahassee, Florida, December 2–5, 2027</h2>
 
 <p>There are no limits on topics. Past experience shows that the more clearly defined the topic and the more guidance the leader provides, the more productive the discussion. "Clearly defined" is not the same as "narrow": very narrow topics tend to exclude potential participants. To review past seminar topics, see the programs in the <a href="../../past-conferences/">Conference Archives</a>.</p>
 
-<p><a href="https://msa2027.exordo.com/" target="_blank">Submit seminar proposals</a> by March 15, 2027. Please provide a 300-word description of the seminar's purpose and format. Seminar leaders' bios are limited to 100 words.</p>
+<p>Submit seminar proposals</a> by March 15, 2027. Please provide a 300-word description of the seminar's purpose and format. Seminar leaders' bios are limited to 100 words.</p>
 
 </section>
 
@@ -170,7 +170,7 @@ Florida State University, Tallahassee, Florida, December 2–5, 2027</h2>
 
 <p>Workshops are participatory and run 90 or 120 minutes. They may be led by one person or by a panel. Participants register for workshops when they register for the conference.</p>
 
-<p><a href="https://msa2027.exordo.com/" target="_blank">Submit workshop proposals</a> by March 15, 2027. Please include a 300-word description of the workshop's purpose and format. Participants' bios are limited to 100 words.</p>
+<p>Submit workshop proposals</a> by March 15, 2027. Please include a 300-word description of the workshop's purpose and format. Participants' bios are limited to 100 words.</p>
 </section>
 
 <section class="prose" aria-labelledby="panel-proposals">
@@ -186,7 +186,7 @@ Florida State University, Tallahassee, Florida, December 2–5, 2027</h2>
  <li>Please name a chair if possible. Otherwise, the program committee will help recruit one.</li>
 </ul>
 
-<p><a href="https://msa2027.exordo.com/" target="_blank">Submit panel proposals</a> by April 30, 2027. Please include a list of participants, paper titles, and a 300-500-word session abstract. Author bios are limited to 100 words.</p>
+<p>Submit panel proposals</a> by April 30, 2027. Please include a list of participants, paper titles, and a 300-500-word session abstract. Author bios are limited to 100 words.</p>
 </section>
 
 <section class="prose" aria-labelledby="roundtable-proposals">
@@ -203,7 +203,7 @@ Florida State University, Tallahassee, Florida, December 2–5, 2027</h2>
  <li>Organizers should identify a chair and include this in the proposal.</li>
 </ul>
 
-<p><a href="https://msa2027.exordo.com/" target="_blank">Submit roundtable proposals</a> by April 30, 2027. Please include a list of participants and a 300-500-word session abstract. Participants' bios are limited to 100 words each.</p>
+<p>Submit roundtable proposals</a> by April 30, 2027. Please include a list of participants and a 300-500-word session abstract. Participants' bios are limited to 100 words each.</p>
 </section>
 
 <section class="prose" aria-labelledby="making-doing-proposals">
@@ -221,7 +221,7 @@ Florida State University, Tallahassee, Florida, December 2–5, 2027</h2>
 
 <p>Making and Doing is a home for the theme's expanded universe: work that crosses media, reaches publics beyond the academy, or treats making as a mode of knowing. Projects drawing on Tallahassee and Florida archives, collections, and communities are especially welcome. Space, power, and AV are limited, and the final program will depend on what the conference venues can accommodate.</p>
 
-<p><a href="https://msa2027.exordo.com/" target="_blank">Submit Making and Doing proposals</a> by April 30, 2027. Please include a 300-word description of the project and what attendees will see or do; the format and its space, power, AV, and run-time needs; up to three images or a link to the work; and bios of 100 words for each contributor. Accepted presenters confirm final technical needs by September 15, 2027 and send screening files by November 1, 2027.</p>
+<p>Submit Making and Doing proposals</a> by April 30, 2027. Please include a 300-word description of the project and what attendees will see or do; the format and its space, power, AV, and run-time needs; up to three images or a link to the work; and bios of 100 words for each contributor. Accepted presenters confirm final technical needs by September 15, 2027 and send screening files by November 1, 2027.</p>
 </section>
 
 <section class="prose" aria-labelledby="individual-stream-proposals">
@@ -229,7 +229,7 @@ Florida State University, Tallahassee, Florida, December 2–5, 2027</h2>
 
 <p>Individual paper proposals must speak directly to one of this year's streams. The program committee and the SIGs in charge of each stream will build panels and roundtables from the individual papers.</p>
 
-<p><a href="https://msa2027.exordo.com/" target="_blank">Submit individual paper proposals</a> by April 30, 2027. Please include a 300-word abstract. Author bios are limited to 100 words.</p>
+<p>Submit individual paper proposals</a> by April 30, 2027. Please include a 300-word abstract. Author bios are limited to 100 words.</p>
 </section>
 
 <section class="prose" aria-labelledby="spanish-proposals">
@@ -237,15 +237,15 @@ Florida State University, Tallahassee, Florida, December 2–5, 2027</h2>
 
 <p>New this year, MSA 2027 will include a thread of sessions in Spanish. We invite panels, roundtables, and individual papers in Spanish on any aspect of modernism, and especially on Latin American, Caribbean, Iberian, Latinx, and hemispheric modernisms. Tallahassee's place in the Gulf South and the circum-Caribbean makes it a fitting home for the experiment, and we hope it will open the MSA to colleagues who work mainly in Spanish.</p>
 
-<p>Spanish-language proposals follow the same formats, word limits, and deadlines as the calls above and are submitted through ExOrdo at [<a href="https://msa2027.exordo.com/" target="_blank">msa2027.exordo.com</a>]. Please choose [the Spanish-language option] when you submit, and give every session and paper a bilingual title, with the Spanish first and the English after a slash (Título en español / English Title). Proposals will be read by reviewers fluent in Spanish, recruited by the program committee and the local organizing committee. Accepted sessions will appear in the program under their bilingual titles, with a note that the presentations will be in Spanish. Spanish-language sessions count toward the participation limits below, and the membership and in-person requirements apply.</p>
+<p>Spanish-language proposals follow the same formats, word limits, and deadlines as the calls above. Please choose [the Spanish-language option] when you submit, and give every session and paper a bilingual title, with the Spanish first and the English after a slash (Título en español / English Title). Proposals will be read by reviewers fluent in Spanish, recruited by the program committee and the local organizing committee. Accepted sessions will appear in the program under their bilingual titles, with a note that the presentations will be in Spanish. Spanish-language sessions count toward the participation limits below, and the membership and in-person requirements apply.</p>
 
-<p><a href="https://msa2027.exordo.com/" target="_blank">Submit Spanish-language proposals</a> by April 30, 2027.</p>
+<p>Submit Spanish-language proposals</a> by April 30, 2027.</p>
 
 <p>Como novedad este año, MSA 2027 incluirá una línea de sesiones relacionadas con el modernismo el mundo hispano. Invitamos a presentar paneles, mesas redondas y ponencias individuales en español sobre cualquier aspecto del modernismo y las vanguardias, y en especial sobre los modernismos latinoamericanos, caribeños, ibéricos, latinx y hemisféricos. La localización geográfica de Tallahassee entre el Golfo de México y el Caribe convierte el campus de la Universidad del Estado de Florida (FSU) en una sede idónea en la que recibir a especialistas del modernismo en el mundo hispano, acercando un campo de investigación hasta ahora descuidado en la MSA.</p>
 
-<p>Las propuestas en español siguen los mismos formatos, extensiones y plazos que las convocatorias anteriores y se envían a través de ExOrdo en [<a href="https://msa2027.exordo.com/" target="_blank">msa2027.exordo.com</a>]. Al enviarlas, seleccione [la opción en español] e incluya, además del título en español, un título en inglés para cada sesión y ponencia. Las propuestas serán evaluadas por especialistas en el campo con dominio del español, invitados por el comité del programa y el comité organizador local. Las sesiones seleccionadas figurarán en el programa oficial de la convocatoria con ambos títulos y con una nota que indique que las presentaciones serán en español. Las sesiones en español cuentan para los límites de participación que se indican abajo, y se aplican los mismos requisitos de asociación a la MSA y presentación en persona.</p>
+<p>Las propuestas en español siguen los mismos formatos, extensiones y plazos que las convocatorias anteriores. Al enviarlas, seleccione [la opción en español] e incluya, además del título en español, un título en inglés para cada sesión y ponencia. Las propuestas serán evaluadas por especialistas en el campo con dominio del español, invitados por el comité del programa y el comité organizador local. Las sesiones seleccionadas figurarán en el programa oficial de la convocatoria con ambos títulos y con una nota que indique que las presentaciones serán en español. Las sesiones en español cuentan para los límites de participación que se indican abajo, y se aplican los mismos requisitos de asociación a la MSA y presentación en persona.</p>
 
-<p><a href="https://msa2027.exordo.com/" target="_blank">Envíe sus propuestas en español</a> antes del 30 de abril de 2027.</p>
+<p>Envíe sus propuestas en español</a> antes del 30 de abril de 2027.</p>
 </section>
 
 <section class="prose" aria-labelledby="participation">
