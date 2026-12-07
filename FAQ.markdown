@@ -20,14 +20,12 @@ permalink: /FAQ/
 <p>Go to the <a
 		href="https://msa.press.jhu.edu/membership/join"
 		>online registration page</a> and follow the directions there.</p><br>
-<!--
-<h2>What is my membership number?</h2>
 
+<!-- <h2>What is my membership number?</h2>
 <p>Your membership number identifies you as a member of the MSA to the
-	JHUP. Go to the <a href="/cgi-bin/member_number_lookup.cgi"
-		>Membership Number Retrieval</a> page to find out how to locate
-	it.</p>
--->	
+JHUP. Go to the <a href="/cgi-bin/member_number_lookup.cgi">Membership Number Retrieval</a> page to find out how to locate
+it.</p> -->	
+
 <h2>How do I contact the Johns Hopkins University Press?</h2>
 <p>You may contact the Johns Hopkins University Press by writing them at
 	the following address:</p>
@@ -53,5 +51,5 @@ permalink: /FAQ/
 <p> Members using the Google Group mailing list are expected to follow
 	the MSA's <a href="/about/mission/">Code of Conduct</a>. </p><br>
 <h2 id="site-admin">I have a question about this website.</h2>
-<p>Please email the <a href="/about/governance/#techchair" target="_blank">Technology and Infrastructure Chair</a>.</p>
+<p>Please email the <a href="/about/governance/#techchair">Technology and Infrastructure Chair</a>.</p>
 <!-- #EndEditable -->
