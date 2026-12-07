@@ -44,7 +44,7 @@ sidebar:
 <p><b>Chair, Finance</b> (Treasurer): <a
 		href="mailto:stephanie.tavera@tamuk.edu">Stephanie Tavera</a>, Texas A&M University, Kingsville</p>
 		
-<p><b>Chair, Technology and Infrastructure</b>: <a
+<p id="techchair"><b>Chair, Technology and Infrastructure</b>: <a 
 	href="mailto:cmak@qc.cuny.edu">Cliff Mak</a>, CUNY Queens College</p>
 	
 <p><b>Contingent Faculty Representative</b>: <a

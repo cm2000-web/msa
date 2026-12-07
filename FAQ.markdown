@@ -9,17 +9,17 @@ permalink: /FAQ/
 <h2>How do I join the Modernist Studies Association?</h2>
 <p>Go to the <a
 		href="https://msa.press.jhu.edu/membership/register"
-		>Online Membership Form</a> and follow the directions there.</p>
+		>Online Membership Form</a> and follow the directions there.</p><br>
 <h2> How do I know if I am a current MSA member or if my membership is
 	expired?</h2>
 <p> If you are unsure if you are a current member, please contact JHUP
 	customer service at: 1-800-548-1784 or <a
 		href="mailto:jrnlcirc@press.jhu.edu">jrnlcirc@press.jhu.edu</a>
-</p>
+</p><br>
 <h2> How do I renew my MSA membership?</h2>
 <p>Go to the <a
 		href="https://msa.press.jhu.edu/membership/join"
-		>online registration page</a> and follow the directions there.</p>
+		>online registration page</a> and follow the directions there.</p><br>
 <!--
 <h2>What is my membership number?</h2>
 
@@ -36,9 +36,9 @@ permalink: /FAQ/
 <p>You may fax or e-mail them at the following:</p>
 <p>Fax: (410) 516-3866<br /> Email: <a
 		href="mailto:jrnlcirc@press.jhu.edu">jrnlcirc@press.jhu.edu</a>
-</p>
+</p><br>
 <h2>How do I submit an essay for <em>Modernism/modernity</em>?</h2>
-<p>You can find submissions guidelines on the <a href="https://www.moderniststudies.org/journal/">journal's page</a> on	our site.</p>
+<p>You can find submissions guidelines on the <a href="https://www.moderniststudies.org/journal/">journal's page</a> on	our site.</p><br>
 <h2>What is the msa-members mailing list? How do I join?</h2>
 <p>The MSA uses a Google Group mailing list to communicate with 
 	members.</p>
@@ -51,5 +51,7 @@ permalink: /FAQ/
 	<li>Click on the "Ask to join group" option.</li>
 </ul>
 <p> Members using the Google Group mailing list are expected to follow
-	the MSA's <a href="/about/mission/">Code of Conduct</a>. </p>
+	the MSA's <a href="/about/mission/">Code of Conduct</a>. </p><br>
+<h2 id="site-admin">I have a question about this website.</h2>
+<p>Please email the <a href="/about/governance/#techchair" target="_blank">Technology and Infrastructure Chair</a>.</p>
 <!-- #EndEditable -->
