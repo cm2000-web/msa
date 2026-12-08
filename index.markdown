@@ -315,10 +315,13 @@ style="background-color: #000; background-image: linear-gradient(rgba(0, 0, 0, 0
 		<font color="black">MSA on</font>
 		<img src="assets/bsky.jpg" style="height: 26px;">
 	</a>
-</div>	
+</div>
+
+<script type="module" src="https://cdn.jsdelivr.net/npm/bsky-embed/dist/bsky-embed.es.js" async></script>
+
 <script src="https://cdn.jsdelivr.net/npm/bsky-embed/dist/bsky-embed.es.js" async></script>
 <bsky-embed
-username="moderniststudies.bsky.social"			feed="at%3A%2F%2Fdid%3Aplc%3Az72i7hdynmk6r22z27h6tvur%2Fapp.bsky.feed.generator%2Fwhats-hot&limit=1"
+username="moderniststudies.bsky.social"
 mode=""
 limit="3"
 custom-styles="img.rounded-full { display: none; } .flex > div { max-width: 100%; } p.ml-10 { margin-left: 0; margin-bottom: 0.5em; } .text-sm { font-size: 0.75rem; }"
